@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>APF Paper 8 — Derivation DAG</title>
+  <title>Historical Dependency Graph | APF Paper 8</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="https://d3js.org/d3.v7.min.js"></script>
   <style>
@@ -42,7 +42,7 @@
       display: none;
     }
     #status.visible { display: block; }
-    #status.success { background: #d4edda; border-color: #28a745; color: #155724; }
+    #status.complete { background: #d4edda; border-color: #28a745; color: #155724; }
     main {
       display: grid; grid-template-columns: 1fr 320px;
       height: calc(100vh - 70px); overflow: hidden;
@@ -84,7 +84,7 @@
     .node circle { stroke: white; stroke-width: 1.5px; cursor: pointer; }
     .node text { font-size: 11px; pointer-events: none; }
     .node.faded circle, .node.faded text { opacity: 0.2; }
-    .node.passed circle { stroke: #27ae60; stroke-width: 3px; }
+    .node.visited circle { stroke: #27ae60; stroke-width: 3px; }
     .node.failed circle { stroke: #c0392b; stroke-width: 3px; }
     .link { stroke: var(--link); stroke-width: 1.2px; fill: none; }
     .link.faded { opacity: 0.1; }
@@ -95,18 +95,30 @@
     }
     footer a { color: var(--muted); }
   </style>
+
+<meta name="description" content="APF Paper 8 companion dependency visualization. Read the current paper and supplements for assumptions and scope. This graph does not execute scientific checks.">
+<link rel="canonical" href="https://ethan-brooke.github.io/APF-Paper-8-Admissibility-Capacity-Ledger/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Historical Dependency Graph | APF Paper 8">
+<meta property="og:description" content="APF Paper 8 companion dependency visualization. Read the current paper and supplements for assumptions and scope. This graph does not execute scientific checks.">
+<meta property="og:url" content="https://ethan-brooke.github.io/APF-Paper-8-Admissibility-Capacity-Ledger/">
+<meta property="og:image" content="https://admissibilityphysics.com/assets/corpus-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Admissibility Physics — research by Ethan Brooke">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
   <header>
     <div>
       <h1>Paper 8 — The Admissibility-Capacity Ledger</h1>
-      <div class="subtitle">Interactive derivation DAG · 36 checks · APF v6.8</div>
+      <div class="subtitle">Historical dependency graph · 36 nodes · snapshot APF v6.8</div>
     </div>
     <div class="controls">
-      <button id="run-checks-btn">▶ Run All Checks</button>
+      <button id="run-checks-btn">▶ Animate dependency order</button>
       <button id="reset-btn">⟳ Reset View</button>
     </div>
-  </header>
+  </header><section aria-label="Publication status" style="padding:12px 20px;border-bottom:1px solid currentColor;font-size:14px;line-height:1.5"><strong>Companion snapshot.</strong> This graph preserves an earlier repository edition. <a style="color:inherit" href="https://admissibilityphysics.com/papers/paper-8/">Read current Paper 8 v2.19 and its supplements</a> · <a style="color:inherit" href="https://admissibilityphysics.com/start-here.html">Corpus reading guide</a>. Graph exploration does not execute scientific checks.</section>
   <div id="status"></div>
   <main>
     <div id="graph">
@@ -544,19 +556,20 @@ function highlightSubgraph(d) {
 }
 
 document.getElementById('reset-btn').onclick = () => {
-  node.classed('faded', false).classed('passed', false).classed('failed', false);
+  node.classed('faded', false).classed('visited', false).classed('failed', false);
   link.classed('faded', false).classed('highlight', false);
   document.getElementById('sidebar').innerHTML = `<h2>Theorem details</h2>${sidebarEmpty}`;
   const status = document.getElementById('status');
-  status.classList.remove('visible', 'success');
+  status.classList.remove('visible', 'complete');
   status.textContent = '';
 };
 
 document.getElementById('run-checks-btn').onclick = async () => {
   const status = document.getElementById('status');
   status.classList.add('visible');
-  status.classList.remove('success');
-  status.textContent = 'Animating verification in topological order...';
+  status.classList.remove('complete');
+  status.textContent = 'Animating dependency order...';
+  node.classed('visited', false);
 
   // Topological sort
   const inDeg = new Map(NODES.map(n => [n.id, 0]));
@@ -578,10 +591,10 @@ document.getElementById('run-checks-btn').onclick = async () => {
   // Animate
   for (const id of topo) {
     await new Promise(r => setTimeout(r, 80));
-    node.filter(n => n.id === id).classed('passed', true);
+    node.filter(n => n.id === id).classed('visited', true);
   }
-  status.classList.add('success');
-  status.textContent = `✓ All ${topo.length} checks marked passed (visual; run python run_checks.py for actual verification).`;
+  status.classList.add('complete');
+  status.textContent = !NODES.length ? 'This snapshot contains no graph nodes. No scientific checks were executed.' : (topo.length === NODES.length ? 'Animation complete: ' + topo.length + ' nodes visited. No scientific checks were executed.' : 'Traversal incomplete: cycle or unresolved dependency. No scientific checks were executed.');
 };
 
 sim.on('tick', () => {

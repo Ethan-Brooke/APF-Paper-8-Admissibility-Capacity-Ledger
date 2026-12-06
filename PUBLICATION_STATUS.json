@@ -1,0 +1,15 @@
+{
+  "schema": "apf.publication_status.v1",
+  "updated": "2026-12-06",
+  "published_paper": {
+    "paper": 8,
+    "title": "APF Paper 8 \u2014 The Admissibility-Capacity Ledger",
+    "version": "2.19",
+    "version_doi": "10.5281/zenodo.21793503",
+    "url": "https://admissibilityphysics.com/papers/paper-8/"
+  },
+  "public_catalog": "https://admissibilityphysics.com/corpus.json",
+  "bundled_source_commit": "499f40449364e236031bc1ed6545b5bfb1141198",
+  "companion_snapshot_status": "historical; publication currency is not code currency",
+  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution."
+}
