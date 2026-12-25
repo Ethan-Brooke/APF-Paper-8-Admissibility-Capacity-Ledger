@@ -1,9 +1,9 @@
 {
   "schema": "apf.publication_status.v1",
-  "updated": "2026-12-06",
+  "updated": "2026-12-24",
   "published_paper": {
     "paper": 8,
-    "title": "APF Paper 8 \u2014 The Admissibility-Capacity Ledger",
+    "title": "APF Paper 8 — The Admissibility-Capacity Ledger",
     "version": "2.19",
     "version_doi": "10.5281/zenodo.21793503",
     "url": "https://admissibilityphysics.com/papers/paper-8/"
@@ -11,5 +11,26 @@
   "public_catalog": "https://admissibilityphysics.com/corpus.json",
   "bundled_source_commit": "499f40449364e236031bc1ed6545b5bfb1141198",
   "companion_snapshot_status": "historical; publication currency is not code currency",
-  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution."
+  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution.",
+  "published_supplements": [
+    {
+      "paper": 8,
+      "family": "supp",
+      "title": "APF Paper 8 — The Admissibility-Capacity Ledger (Technical Supplement)",
+      "version": "2.33",
+      "version_doi": "10.5281/zenodo.22819586",
+      "concept_doi": "10.5281/zenodo.19714971",
+      "url": "https://admissibilityphysics.com/papers/paper-8-supplement/"
+    }
+  ],
+  "quantum_chain": {
+    "name": "The Quantum Chain",
+    "version": "V1.9",
+    "version_doi": "10.5281/zenodo.25621419",
+    "concept_doi": "10.5281/zenodo.25022021",
+    "source_commit": "14216c9cf2861eb13206462e5e007e150a6de9bb",
+    "repository": "https://github.com/Ethan-Brooke/The-Quantum-Chain",
+    "proof": "https://admissibilityphysics.com/quantum-chain/#proof",
+    "scope": "The Quantum Chain V1.9 proves five stages and the closing theorem for one drawn example in Spencer-Brown’s calculus. We specify the wiring, unit record cost and tests. Lean verifies reversible motion before recording and persistence of recorded answers in this system. The 31 readings document the choices and interpretation. The trace gives cost shares. Their interpretation as probabilities and the composition of independently prepared systems remain open."
+  }
 }

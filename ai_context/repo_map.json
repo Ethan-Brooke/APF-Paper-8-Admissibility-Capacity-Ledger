@@ -1,184 +1,532 @@
 {
   "schema": "apf.repo_map.v1",
-  "generated_at": "2026-04-23T20:13:50.431021+00:00",
-  "paper": {
-    "number": 8,
-    "title": "The Admissibility-Capacity Ledger",
-    "current_version": "v2.9",
-    "zenodo_doi": "10.5281/zenodo.19721384",
-    "zenodo_url": "https://doi.org/10.5281/zenodo.19721384",
-    "github_slug": "APF-Paper-8-Admissibility-Capacity-Ledger",
-    "github_url": "https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger"
+  "updated": "2026-12-24",
+  "repository": "Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger",
+  "published_paper": {
+    "paper": 8,
+    "title": "APF Paper 8 — The Admissibility-Capacity Ledger",
+    "version": "2.19",
+    "version_doi": "10.5281/zenodo.21793503",
+    "url": "https://admissibilityphysics.com/papers/paper-8/"
   },
-  "codebase_version": "v6.9",
-  "corpus": [
+  "published_supplements": [
     {
-      "number": 0,
-      "title": "What Physics Permits: An Ontology for Admissibility Physics",
-      "current_version": "v3.0",
-      "zenodo_doi": "10.5281/zenodo.18439523",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439523",
-      "github_slug": "APF-Paper-0-What-Physics-Permits",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-0-What-Physics-Permits",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 1,
-      "title": "The Enforceability of Distinction: Quantum Structure from Finite Enforcement Capacity",
-      "current_version": "v4.0-PLEC",
-      "zenodo_doi": "10.5281/zenodo.18439200",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439200",
-      "github_slug": "APF-Paper-1-The-Enforceability-of-Distinction",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-1-The-Enforceability-of-Distinction",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 2,
-      "title": "The Structure of Admissible Physics: Non-Closure, Gauge Origin, Capacity Counting, and the 61-Type Partition",
-      "current_version": "v5.3-PLEC",
-      "zenodo_doi": "10.5281/zenodo.18439274",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439274",
-      "github_slug": "APF-Paper-2-The-Structure-of-Admissible-Physics",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-2-The-Structure-of-Admissible-Physics",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 3,
-      "title": "Ledgers: Admissible Dynamics, Entropy, and the Arrow of Time",
-      "current_version": "v3.2",
-      "zenodo_doi": "10.5281/zenodo.18439363",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439363",
-      "github_slug": "APF-Paper-3-Ledgers-Entropy-Time-Cost",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-3-Ledgers-Entropy-Time-Cost",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 4,
-      "title": "Admissibility Constraints and Structural Saturation",
-      "current_version": "v2.0",
-      "zenodo_doi": "10.5281/zenodo.18439397",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439397",
-      "github_slug": "APF-Paper-4-Admissibility-Constraints-Field-Content",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-4-Admissibility-Constraints-Field-Content",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 5,
-      "title": "Quantum Structure from Finite Enforceability",
-      "current_version": "v2.0-PLEC",
-      "zenodo_doi": "10.5281/zenodo.18439433",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439433",
-      "github_slug": "APF-Paper-5-Quantum-Structure-Hilbert-Born",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-5-Quantum-Structure-Hilbert-Born",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 6,
-      "title": "Dynamics and Geometry as Optimal Admissible Reallocation",
-      "current_version": "v2.0-PLEC",
-      "zenodo_doi": "10.5281/zenodo.18439445",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439445",
-      "github_slug": "APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 7,
-      "title": "Action, Internalization, and the Lagrangian",
-      "current_version": "v2.0",
-      "zenodo_doi": "10.5281/zenodo.18439513",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18439513",
-      "github_slug": "APF-Paper-7-Action-Internalization-Lagrangian",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-7-Action-Internalization-Lagrangian",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": 13,
-      "title": "The Minimal Admissibility Core",
-      "current_version": "v8.3-PLEC",
-      "zenodo_doi": "10.5281/zenodo.18361446",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18361446",
-      "github_slug": "APF-Paper-13-The-Minimal-Admissibility-Core",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-13-The-Minimal-Admissibility-Core",
-      "github_status": "public",
-      "is_this_repo": false
-    },
-    {
-      "number": "engine",
-      "title": "Admissibility Physics: Unified Theorem Bank & Verification Engine",
-      "current_version": "v6.9",
-      "zenodo_doi": "10.5281/zenodo.18529115",
-      "zenodo_url": "https://doi.org/10.5281/zenodo.18529115",
-      "github_slug": "APF-Codebase",
-      "github_url": "https://github.com/Ethan-Brooke/APF-Codebase",
-      "github_status": "pending",
-      "is_this_repo": false
+      "paper": 8,
+      "family": "supp",
+      "title": "APF Paper 8 — The Admissibility-Capacity Ledger (Technical Supplement)",
+      "version": "2.33",
+      "version_doi": "10.5281/zenodo.22819586",
+      "concept_doi": "10.5281/zenodo.19714971",
+      "url": "https://admissibilityphysics.com/papers/paper-8-supplement/"
     }
   ],
+  "quantum_chain": {
+    "name": "The Quantum Chain",
+    "version": "V1.9",
+    "version_doi": "10.5281/zenodo.25621419",
+    "concept_doi": "10.5281/zenodo.25022021",
+    "source_commit": "14216c9cf2861eb13206462e5e007e150a6de9bb",
+    "repository": "https://github.com/Ethan-Brooke/The-Quantum-Chain",
+    "proof": "https://admissibilityphysics.com/quantum-chain/#proof",
+    "scope": "The Quantum Chain V1.9 proves five stages and the closing theorem for one drawn example in Spencer-Brown’s calculus. We specify the wiring, unit record cost and tests. Lean verifies reversible motion before recording and persistence of recorded answers in this system. The 31 readings document the choices and interpretation. The trace gives cost shares. Their interpretation as probabilities and the composition of independently prepared systems remain open."
+  },
+  "catalog_url": "https://admissibilityphysics.com/corpus.json",
   "entry_points": {
     "ai": "START_HERE.md",
     "human": "README.md",
     "verification": "run_checks.py",
-    "manuscript": "Paper_8_Admissibility_Capacity_Ledger_v2.9.pdf"
+    "manuscript": "Paper_8_Admissibility_Capacity_Ledger_v2.9.pdf",
+    "scope": "ai_context/AGENTS.md",
+    "citations": "ai_context/CITING.md",
+    "status": "PUBLICATION_STATUS.json",
+    "walkthrough": "https://admissibilityphysics.com/#record-test",
+    "proof": "https://admissibilityphysics.com/quantum-chain/#proof"
   },
-  "read_order_for_ai": [
+  "file_paths": [
+    ".gitignore",
+    "APF_Reviewer_Walkthrough.ipynb",
+    "LICENSE",
+    "MANIFEST.custom",
+    "Old/zenodo.json.pre-relation-fix",
+    "PUBLICATION_STATUS.json",
+    "Paper_8_Admissibility_Capacity_Ledger_Supplement_v2.5.pdf",
+    "Paper_8_Admissibility_Capacity_Ledger_Supplement_v2.5.tex",
+    "Paper_8_Admissibility_Capacity_Ledger_v2.9.pdf",
+    "Paper_8_Admissibility_Capacity_Ledger_v2.9.tex",
+    "README.md",
+    "REVIEWERS_GUIDE.md",
+    "SETUP.md",
+    "START_HERE.md",
+    "ai_context/AGENTS.md",
+    "ai_context/ARGUMENT_FLOW.md",
+    "ai_context/AUDIT_DISCIPLINE.md",
+    "ai_context/CITING.md",
+    "ai_context/CLAIMS_LEDGER.md",
+    "ai_context/DO_NOT_CLAIM.md",
+    "ai_context/FRAMEWORK_OVERVIEW.md",
+    "ai_context/GLOSSARY.md",
+    "ai_context/HOW_TO_VERIFY.md",
+    "ai_context/LOCAL_VS_IMPORTED.md",
+    "ai_context/OPEN_PROBLEMS.md",
+    "ai_context/PAPER_LINEAGE.md",
+    "ai_context/STARTING_PROMPTS.md",
+    "ai_context/THEOREMS.md",
+    "ai_context/derivation_graph.json",
+    "ai_context/repo_map.json",
+    "ai_context/theorems.json",
+    "ai_context/wiki/Index.md",
+    "ai_context/wiki/codebase/APF Codebase.md",
+    "ai_context/wiki/codebase/Cosmological Predictions.md",
+    "ai_context/wiki/codebase/Open Problems.md",
+    "ai_context/wiki/codebase/Predictions Catalog.md",
+    "ai_context/wiki/codebase/Red Team Tests.md",
+    "ai_context/wiki/concepts/Axiom A1.md",
+    "ai_context/wiki/concepts/Born Rule.md",
+    "ai_context/wiki/concepts/Derivation Chain.md",
+    "ai_context/wiki/concepts/Enforcement Budget.md",
+    "ai_context/wiki/concepts/Gauge Uniqueness.md",
+    "ai_context/wiki/concepts/Gram Matrix.md",
+    "ai_context/wiki/concepts/Non-Closure Theorem.md",
+    "ai_context/wiki/concepts/PLEC Rollout Plan.md",
+    "ai_context/wiki/concepts/Principle - Minimum-Cost Ontology.md",
+    "ai_context/wiki/concepts/Reconstruction Programs.md",
+    "ai_context/wiki/concepts/Tensor Product Structure.md",
+    "ai_context/wiki/papers/Paper 1 - Spine.md",
+    "ai_context/wiki/papers/Paper 13 - Minimal Admissibility Core.md",
+    "ai_context/wiki/papers/Paper 2 - Structure.md",
+    "ai_context/wiki/papers/Paper 3 - Ledgers.md",
+    "ai_context/wiki/papers/Paper 4 - Constraints.md",
+    "ai_context/wiki/papers/Paper 5 - Quantum.md",
+    "ai_context/wiki/papers/Paper 6 - Dynamics and Geometry.md",
+    "ai_context/wiki/papers/Paper 7 - Action.md",
+    "ai_context/wiki/papers/What Physics Permits.md",
+    "apf/Old/bank_pre-14e3_2026-04-22.py",
+    "apf/Old/bank_pre-14e5-retraction_2026-04-22.py",
+    "apf/Old/bank_pre-FRE_2026-04-22.py",
+    "apf/Old/bank_pre-Phase14a_2026-04-22.py",
+    "apf/Old/bank_pre-Phase14c1_2026-04-22.py",
+    "apf/Old/fractional_reading_pre-14e3-correction_2026-04-22.py",
+    "apf/Old/fractional_reading_pre-Lambda-absolute_2026-04-22.py",
+    "apf/Old/lambda_absolute_pre-14e3-correction_2026-04-22.py",
+    "apf/Old/lambda_refinement_RETRACTED_2026-04-22.py",
+    "apf/Old/subspace_functors_pre-phase14c2_2026-04-22.py",
+    "apf/Old/subspace_functors_pre-phase14c3_2026-04-22.py",
+    "apf/Old/unification_three_levels_pre-phase14c1_2026-04-22.py",
+    "apf/__init__.py",
+    "apf/apf_utils.py",
+    "apf/bank.py",
+    "apf/core.py",
+    "apf/cosmology.py",
+    "apf/crystal.py",
+    "apf/crystal_axiom_roots.py",
+    "apf/crystal_metrics.py",
+    "apf/crystal_snapshot_v6.9.json",
+    "apf/crystal_snapshot_v6.9_pre-Phase14f.json",
+    "apf/extensions.py",
+    "apf/formal_kernel.py",
+    "apf/fractional_reading.py",
+    "apf/gauge.py",
+    "apf/generations.py",
+    "apf/gravity.py",
+    "apf/horizon_joint_bridge.py",
+    "apf/i4_composition.py",
+    "apf/internalization.py",
+    "apf/internalization_geo.py",
+    "apf/killed_rivals.py",
+    "apf/lambda_absolute.py",
+    "apf/lambda_operator_derivation.py",
+    "apf/majorana.py",
+    "apf/numeric_fallback.py",
+    "apf/phase_14d3_completions.py",
+    "apf/plec.py",
+    "apf/quantum_operator_derivation.py",
+    "apf/red_team.py",
+    "apf/session_cosmo_update.py",
+    "apf/session_delta_pmns.py",
+    "apf/session_nnlo.py",
+    "apf/session_phase2_confrontation.py",
+    "apf/session_qg.py",
+    "apf/session_v63c.py",
+    "apf/spacetime.py",
+    "apf/standalone/L_CKM_resolution_limit.py",
+    "apf/standalone/L_Cauchy_uniqueness.py",
+    "apf/standalone/__init__.py",
+    "apf/standalone/phase1_seesaw_closure.py",
+    "apf/standalone/phase5_theorem_R_audit.py",
+    "apf/subspace_functors.py",
+    "apf/supplements.py",
+    "apf/test_no_smuggling.py",
+    "apf/thermal_absolute.py",
+    "apf/unification.py",
+    "apf/unification_projection_essentiality.py",
+    "apf/unification_three_levels.py",
+    "apf/validation.py",
+    "derivation_graph.json",
+    "docs/index.html",
+    "docs/llms.txt",
+    "history/github-refresh-2026-12-06/README.md",
+    "history/github-refresh-2026-12-06/START_HERE.md",
+    "history/github-refresh-2026-12-06/docs/index.html",
+    "interactive_dag.html",
+    "llms.txt",
+    "minimal_working_example/README.md",
+    "minimal_working_example/WHY_THIS_MATTERS.md",
+    "minimal_working_example/toy_interface_expected_output.txt",
+    "minimal_working_example/toy_interface_numpy.py",
+    "pyproject.toml",
+    "quick_demo.py",
+    "repo_map.json",
+    "run_checks.py",
+    "setup.py",
+    "theorems.json",
+    "verify_all.py",
+    "zenodo.json"
+  ],
+  "file_count": 138,
+  "snapshot_source": "499f40449364e236031bc1ed6545b5bfb1141198",
+  "inventory_scope": "file_paths lists the companion repository. Use the catalog for current publication metadata. Bundled checks, dependency edges and manuscripts describe the earlier source snapshot.",
+  "paper": {
+    "number": 8,
+    "title": "APF Paper 8 — The Admissibility-Capacity Ledger",
+    "current_version": "v2.19",
+    "zenodo_doi": "10.5281/zenodo.19721384",
+    "zenodo_url": "https://doi.org/10.5281/zenodo.19721384",
+    "version_doi": "10.5281/zenodo.21793503",
+    "github_slug": "APF-Paper-8-Admissibility-Capacity-Ledger",
+    "github_url": "https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger",
+    "github_status": "public",
+    "reading_room": "https://admissibilityphysics.com/papers/paper-8/",
+    "bundled_version": "v2.9"
+  },
+  "corpus": [
     {
-      "order": 1,
-      "path": "START_HERE.md",
-      "purpose": "AI operational checklist; read-first for AI agents (7 steps + corpus inventory)"
+      "number": 0,
+      "title": "APF Paper 0 — What Physics Permits: A Constraint-First Framework for Physics",
+      "current_version": "v6.3.2",
+      "zenodo_doi": "10.5281/zenodo.18439523",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439523",
+      "version_doi": "10.5281/zenodo.24151240",
+      "github_slug": "APF-Paper-0-What-Physics-Permits",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-0-What-Physics-Permits",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-0/"
     },
     {
-      "order": 1,
-      "path": "README.md",
-      "purpose": "Human-facing overview with verification quickstart, paper context, citation, and full APF corpus links"
+      "number": 1,
+      "title": "APF Paper 1 — The Enforceability of Distinction",
+      "current_version": "v5.15",
+      "zenodo_doi": "10.5281/zenodo.18439200",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439200",
+      "version_doi": "10.5281/zenodo.22819512",
+      "github_slug": "APF-Paper-1-The-Enforceability-of-Distinction",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-1-The-Enforceability-of-Distinction",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-1/"
     },
     {
-      "order": 2,
-      "path": "REVIEWERS_GUIDE.md",
-      "purpose": "Physics-first 9-section walkthrough for human reviewers (derivation, witness defense, attack surfaces)"
+      "number": 2,
+      "title": "APF Paper 2 — Finite Admissibility and the Failure of Global Description",
+      "current_version": "v7.5",
+      "zenodo_doi": "10.5281/zenodo.18439274",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439274",
+      "version_doi": "10.5281/zenodo.22819524",
+      "github_slug": "APF-Paper-2-The-Structure-of-Admissible-Physics",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-2-The-Structure-of-Admissible-Physics",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-2/"
     },
     {
-      "order": 2,
-      "path": "ai_context/AGENTS.md",
-      "purpose": "Authoritative entry point for AI agents; trust hierarchy, failure modes, current canonical state, corpus inventory"
+      "number": 3,
+      "title": "APF Paper 3 — Entropy, Time, and Accumulated Cost",
+      "current_version": "v3.23",
+      "zenodo_doi": "10.5281/zenodo.18439363",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439363",
+      "version_doi": "10.5281/zenodo.22819535",
+      "github_slug": "APF-Paper-3-Ledgers-Entropy-Time-Cost",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-3-Ledgers-Entropy-Time-Cost",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-3/"
     },
     {
-      "order": 3,
-      "path": "ai_context/FRAMEWORK_OVERVIEW.md",
-      "purpose": "5-minute APF framework synthesis: A1, PLEC, 61-partition, derivation chain, 19 modules, 48 predictions, scope"
+      "number": 4,
+      "title": "APF Paper 4 — Admissibility Constraints and Structural Saturation",
+      "current_version": "v3.9",
+      "zenodo_doi": "10.5281/zenodo.18439397",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439397",
+      "version_doi": "10.5281/zenodo.24151211",
+      "github_slug": "APF-Paper-4-Admissibility-Constraints-Field-Content",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-4-Admissibility-Constraints-Field-Content",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-4/"
     },
     {
-      "order": 4,
-      "path": "ai_context/GLOSSARY.md",
-      "purpose": "Vocabulary reference: axioms (A1, MD, A2, BW), PLEC primitives, regime-exit taxonomy, epistemic tags"
+      "number": 5,
+      "title": "APF Paper 5 — Quantum Structure from Finite Enforceability",
+      "current_version": "v2.29",
+      "zenodo_doi": "10.5281/zenodo.18439433",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439433",
+      "version_doi": "10.5281/zenodo.22819559",
+      "github_slug": "APF-Paper-5-Quantum-Structure-Hilbert-Born",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-5-Quantum-Structure-Hilbert-Born",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-5/"
     },
     {
-      "order": 5,
-      "path": "ai_context/theorems.json",
-      "purpose": "Machine-readable theorem catalog: name, module, epistemic tag, dependencies, summary; query with jq"
+      "number": 6,
+      "title": "APF Paper 6 — Dynamics and Geometry as Optimal Admissible Reallocation",
+      "current_version": "v3.20",
+      "zenodo_doi": "10.5281/zenodo.18439445",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439445",
+      "version_doi": "10.5281/zenodo.22819567",
+      "github_slug": "APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-6/"
     },
     {
-      "order": 6,
-      "path": "ai_context/AUDIT_DISCIPLINE.md",
-      "purpose": "Engagement posture for critique/proposal: distinctions that matter, worked-example failure modes (Grok H0)"
+      "number": 7,
+      "title": "APF Paper 7 — A Minimal Quantum of Action from Finite Admissibility",
+      "current_version": "v2.16",
+      "zenodo_doi": "10.5281/zenodo.18439513",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18439513",
+      "version_doi": "10.5281/zenodo.22819578",
+      "github_slug": "APF-Paper-7-Action-Internalization-Lagrangian",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-7-Action-Internalization-Lagrangian",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-7/"
     },
     {
-      "order": 7,
-      "path": "ai_context/OPEN_PROBLEMS.md",
-      "purpose": "Catalog of currently-open problems with verdict columns (escape routes, blocking [P] theorems, what would be required to close)"
+      "number": 8,
+      "title": "APF Paper 8 — The Admissibility-Capacity Ledger",
+      "current_version": "v2.19",
+      "zenodo_doi": "10.5281/zenodo.19721384",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.19721384",
+      "version_doi": "10.5281/zenodo.21793503",
+      "github_slug": "APF-Paper-8-Admissibility-Capacity-Ledger",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-8/"
+    },
+    {
+      "number": 9,
+      "title": "APF Paper 9 — The Geometric Substrate as Cost Structure of Comparison Continuations",
+      "current_version": "v3.8",
+      "zenodo_doi": "10.5281/zenodo.20041675",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.20041675",
+      "version_doi": "10.5281/zenodo.21793511",
+      "github_slug": "APF-Paper-9-Geometric-Substrate",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-9-Geometric-Substrate",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-9/"
+    },
+    {
+      "number": 10,
+      "title": "APF Paper 10 — The Calculus of Finite Continuability",
+      "current_version": "v1.26",
+      "zenodo_doi": "10.5281/zenodo.20041680",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.20041680",
+      "version_doi": "10.5281/zenodo.22819591",
+      "github_slug": "APF-Paper-10-Calculus-of-Finite-Continuability",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-10-Calculus-of-Finite-Continuability",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-10/"
+    },
+    {
+      "number": 13,
+      "title": "APF Paper 13 — The Minimal Admissibility Core",
+      "current_version": "v9.0",
+      "zenodo_doi": "10.5281/zenodo.18361446",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18361446",
+      "version_doi": "10.5281/zenodo.24732709",
+      "github_slug": "APF-Paper-13-The-Minimal-Admissibility-Core",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Paper-13-The-Minimal-Admissibility-Core",
+      "github_status": "public",
+      "reading_room": "https://admissibilityphysics.com/papers/paper-13/"
+    },
+    {
+      "number": "engine",
+      "title": "Admissibility Physics: Unified Theorem Bank & Verification Engine",
+      "zenodo_doi": "10.5281/zenodo.18529115",
+      "zenodo_url": "https://doi.org/10.5281/zenodo.18529115",
+      "github_slug": "APF-Engine",
+      "github_url": "https://github.com/Ethan-Brooke/APF-Engine",
+      "github_status": "public",
+      "is_this_repo": false,
+      "snapshot_version": "v6.9"
+    }
+  ],
+  "corpus_scope": "Paper repositories on GitHub and the Python engine. The published catalog also includes works without companion repositories.",
+  "codebase_version": "v6.9",
+  "edges": [
+    {
+      "from": "START_HERE.md",
+      "to": "ai_context/AGENTS.md",
+      "kind": "references"
+    },
+    {
+      "from": "START_HERE.md",
+      "to": "ai_context/FRAMEWORK_OVERVIEW.md",
+      "kind": "references"
+    },
+    {
+      "from": "START_HERE.md",
+      "to": "ai_context/GLOSSARY.md",
+      "kind": "references"
+    },
+    {
+      "from": "START_HERE.md",
+      "to": "ai_context/AUDIT_DISCIPLINE.md",
+      "kind": "references"
+    },
+    {
+      "from": "START_HERE.md",
+      "to": "ai_context/OPEN_PROBLEMS.md",
+      "kind": "references"
+    },
+    {
+      "from": "START_HERE.md",
+      "to": "ai_context/theorems.json",
+      "kind": "references"
+    },
+    {
+      "from": "START_HERE.md",
+      "to": "run_checks.py",
+      "kind": "references"
+    },
+    {
+      "from": "README.md",
+      "to": "REVIEWERS_GUIDE.md",
+      "kind": "references"
+    },
+    {
+      "from": "README.md",
+      "to": "APF_Reviewer_Walkthrough.ipynb",
+      "kind": "references"
+    },
+    {
+      "from": "README.md",
+      "to": "ai_context/AGENTS.md",
+      "kind": "references"
+    },
+    {
+      "from": "README.md",
+      "to": "run_checks.py",
+      "kind": "references"
+    },
+    {
+      "from": "REVIEWERS_GUIDE.md",
+      "to": "apf/core.py",
+      "kind": "references"
+    },
+    {
+      "from": "REVIEWERS_GUIDE.md",
+      "to": "apf/bank.py",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/AGENTS.md",
+      "to": "ai_context/FRAMEWORK_OVERVIEW.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/AGENTS.md",
+      "to": "ai_context/AUDIT_DISCIPLINE.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/AGENTS.md",
+      "to": "ai_context/OPEN_PROBLEMS.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/FRAMEWORK_OVERVIEW.md",
+      "to": "ai_context/THEOREMS.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/FRAMEWORK_OVERVIEW.md",
+      "to": "ai_context/GLOSSARY.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/AUDIT_DISCIPLINE.md",
+      "to": "ai_context/OPEN_PROBLEMS.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/OPEN_PROBLEMS.md",
+      "to": "ai_context/theorems.json",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/HOW_TO_VERIFY.md",
+      "to": "apf/bank.py",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/HOW_TO_VERIFY.md",
+      "to": "apf/core.py",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/HOW_TO_VERIFY.md",
+      "to": "ai_context/theorems.json",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/STARTING_PROMPTS.md",
+      "to": "ai_context/AUDIT_DISCIPLINE.md",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/THEOREMS.md",
+      "to": "ai_context/theorems.json",
+      "kind": "references"
+    },
+    {
+      "from": "ai_context/derivation_graph.json",
+      "to": "ai_context/theorems.json",
+      "kind": "references"
+    },
+    {
+      "from": "run_checks.py",
+      "to": "apf/bank.py",
+      "kind": "references"
+    },
+    {
+      "from": "apf/bank.py",
+      "to": "apf/core.py",
+      "kind": "references"
+    },
+    {
+      "from": "apf/core.py",
+      "to": "apf/apf_utils.py",
+      "kind": "references"
+    },
+    {
+      "from": "APF_Reviewer_Walkthrough.ipynb",
+      "to": "apf/core.py",
+      "kind": "references"
+    },
+    {
+      "from": "docs/index.html",
+      "to": "ai_context/derivation_graph.json",
+      "kind": "references"
+    },
+    {
+      "from": "Paper_8_Admissibility_Capacity_Ledger_Supplement_v2.5.tex",
+      "to": "apf/core.py",
+      "kind": "references"
+    },
+    {
+      "from": "Paper_8_Admissibility_Capacity_Ledger_v2.9.tex",
+      "to": "apf/core.py",
+      "kind": "references"
     }
   ],
   "files": {
     "START_HERE.md": {
-      "purpose": "AI operational checklist; read-first for AI agents (7 steps + corpus inventory)",
+      "purpose": "Published edition and evidence guide",
       "audience": "AI",
       "read_order": 1,
       "tier": "orientation",
@@ -193,7 +541,7 @@
       ]
     },
     "README.md": {
-      "purpose": "Human-facing overview with verification quickstart, paper context, citation, and full APF corpus links",
+      "purpose": "Introduction and companion snapshot",
       "audience": "human",
       "read_order": 1,
       "tier": "orientation",
@@ -215,7 +563,7 @@
       ]
     },
     "ai_context/AGENTS.md": {
-      "purpose": "Authoritative entry point for AI agents; trust hierarchy, failure modes, current canonical state, corpus inventory",
+      "purpose": "Reading order, scope and archived research advice",
       "audience": "AI",
       "read_order": 2,
       "tier": "context",
@@ -281,7 +629,7 @@
       ]
     },
     "ai_context/CITING.md": {
-      "purpose": "Citation reference: how to cite this paper, the codebase, the framework; full-corpus DOI table",
+      "purpose": "Exact paper, supplement and separate software citations",
       "audience": "both",
       "read_order": null,
       "tier": "context",
@@ -976,179 +1324,158 @@
       "read_order": null,
       "tier": "other",
       "references": []
+    },
+    "MANIFEST.custom": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "Old/zenodo.json.pre-relation-fix": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "PUBLICATION_STATUS.json": {
+      "purpose": "Current editions and historical source commit",
+      "audience": "Both"
+    },
+    "ai_context/ARGUMENT_FLOW.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "ai_context/CLAIMS_LEDGER.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "ai_context/DO_NOT_CLAIM.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "ai_context/LOCAL_VS_IMPORTED.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/bank_pre-14e3_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/bank_pre-14e5-retraction_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/bank_pre-FRE_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/bank_pre-Phase14a_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/bank_pre-Phase14c1_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/fractional_reading_pre-14e3-correction_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/fractional_reading_pre-Lambda-absolute_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/lambda_absolute_pre-14e3-correction_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/lambda_refinement_RETRACTED_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/subspace_functors_pre-phase14c2_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/subspace_functors_pre-phase14c3_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/Old/unification_three_levels_pre-phase14c1_2026-04-22.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/formal_kernel.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/numeric_fallback.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "apf/test_no_smuggling.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "docs/llms.txt": {
+      "purpose": "Public paper and related Lean sources",
+      "audience": "Both"
+    },
+    "history/github-refresh-2026-12-06/README.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "history/github-refresh-2026-12-06/START_HERE.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "history/github-refresh-2026-12-06/docs/index.html": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "llms.txt": {
+      "purpose": "Paper and related Lean sources",
+      "audience": "Both"
+    },
+    "minimal_working_example/README.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "minimal_working_example/WHY_THIS_MATTERS.md": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "minimal_working_example/toy_interface_expected_output.txt": {
+      "purpose": "Companion file",
+      "audience": "Both"
+    },
+    "minimal_working_example/toy_interface_numpy.py": {
+      "purpose": "Companion file",
+      "audience": "Both"
     }
   },
-  "edges": [
-    {
-      "from": "START_HERE.md",
-      "to": "ai_context/AGENTS.md",
-      "kind": "references"
-    },
-    {
-      "from": "START_HERE.md",
-      "to": "ai_context/FRAMEWORK_OVERVIEW.md",
-      "kind": "references"
-    },
-    {
-      "from": "START_HERE.md",
-      "to": "ai_context/GLOSSARY.md",
-      "kind": "references"
-    },
-    {
-      "from": "START_HERE.md",
-      "to": "ai_context/AUDIT_DISCIPLINE.md",
-      "kind": "references"
-    },
-    {
-      "from": "START_HERE.md",
-      "to": "ai_context/OPEN_PROBLEMS.md",
-      "kind": "references"
-    },
-    {
-      "from": "START_HERE.md",
-      "to": "ai_context/theorems.json",
-      "kind": "references"
-    },
-    {
-      "from": "START_HERE.md",
-      "to": "run_checks.py",
-      "kind": "references"
-    },
-    {
-      "from": "README.md",
-      "to": "REVIEWERS_GUIDE.md",
-      "kind": "references"
-    },
-    {
-      "from": "README.md",
-      "to": "APF_Reviewer_Walkthrough.ipynb",
-      "kind": "references"
-    },
-    {
-      "from": "README.md",
-      "to": "ai_context/AGENTS.md",
-      "kind": "references"
-    },
-    {
-      "from": "README.md",
-      "to": "run_checks.py",
-      "kind": "references"
-    },
-    {
-      "from": "REVIEWERS_GUIDE.md",
-      "to": "apf/core.py",
-      "kind": "references"
-    },
-    {
-      "from": "REVIEWERS_GUIDE.md",
-      "to": "apf/bank.py",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/AGENTS.md",
-      "to": "ai_context/FRAMEWORK_OVERVIEW.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/AGENTS.md",
-      "to": "ai_context/AUDIT_DISCIPLINE.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/AGENTS.md",
-      "to": "ai_context/OPEN_PROBLEMS.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/FRAMEWORK_OVERVIEW.md",
-      "to": "ai_context/THEOREMS.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/FRAMEWORK_OVERVIEW.md",
-      "to": "ai_context/GLOSSARY.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/AUDIT_DISCIPLINE.md",
-      "to": "ai_context/OPEN_PROBLEMS.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/OPEN_PROBLEMS.md",
-      "to": "ai_context/theorems.json",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/HOW_TO_VERIFY.md",
-      "to": "apf/bank.py",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/HOW_TO_VERIFY.md",
-      "to": "apf/core.py",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/HOW_TO_VERIFY.md",
-      "to": "ai_context/theorems.json",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/STARTING_PROMPTS.md",
-      "to": "ai_context/AUDIT_DISCIPLINE.md",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/THEOREMS.md",
-      "to": "ai_context/theorems.json",
-      "kind": "references"
-    },
-    {
-      "from": "ai_context/derivation_graph.json",
-      "to": "ai_context/theorems.json",
-      "kind": "references"
-    },
-    {
-      "from": "run_checks.py",
-      "to": "apf/bank.py",
-      "kind": "references"
-    },
-    {
-      "from": "apf/bank.py",
-      "to": "apf/core.py",
-      "kind": "references"
-    },
-    {
-      "from": "apf/core.py",
-      "to": "apf/apf_utils.py",
-      "kind": "references"
-    },
-    {
-      "from": "APF_Reviewer_Walkthrough.ipynb",
-      "to": "apf/core.py",
-      "kind": "references"
-    },
-    {
-      "from": "docs/index.html",
-      "to": "ai_context/derivation_graph.json",
-      "kind": "references"
-    },
-    {
-      "from": "Paper_8_Admissibility_Capacity_Ledger_Supplement_v2.5.tex",
-      "to": "apf/core.py",
-      "kind": "references"
-    },
-    {
-      "from": "Paper_8_Admissibility_Capacity_Ledger_v2.9.tex",
-      "to": "apf/core.py",
-      "kind": "references"
-    }
-  ],
   "metadata": {
-    "total_files": 107,
+    "total_files": 138,
     "total_edges": 33,
     "bundled_checks": 36,
-    "corpus_size": 10
-  }
+    "corpus_size": 13
+  },
+  "read_order_for_ai": [
+    {
+      "order": 1,
+      "path": "START_HERE.md",
+      "purpose": "Published edition and evidence guide"
+    },
+    {
+      "order": 2,
+      "path": "PUBLICATION_STATUS.json",
+      "purpose": "Current editions and historical source commit"
+    },
+    {
+      "order": 3,
+      "path": "ai_context/AGENTS.md",
+      "purpose": "Reading order, scope and archived research advice"
+    },
+    {
+      "order": 4,
+      "path": "ai_context/CITING.md",
+      "purpose": "Exact paper, supplement and separate software citations"
+    }
+  ]
 }

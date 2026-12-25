@@ -1,0 +1,18 @@
+# APF Paper 8 — The Admissibility-Capacity Ledger
+
+> This repository holds companion materials. Check the edition and the assumptions of each result before using the bundled text or Python code.
+
+- [Paper 8 v2.19](https://doi.org/10.5281/zenodo.21793503) and [Reading Room](https://admissibilityphysics.com/papers/paper-8/)
+- [Technical supplement v2.33](https://doi.org/10.5281/zenodo.22819586)
+- [Citation guidance](https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger/blob/main/ai_context/CITING.md) and [source inventory](https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger/blob/main/ai_context/repo_map.json)
+- [Evidence and scope](https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger/blob/main/START_HERE.md) and [publication status](https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger/blob/main/PUBLICATION_STATUS.json)
+- [Complete APF catalog](https://admissibilityphysics.com/corpus.json)
+
+## Related work in Lean
+
+Try reading the same place twice, then recording a different place. Only the second choice increases the number of distinct places used.
+
+The Quantum Chain V1.9 proves five stages and the closing theorem for one drawn example in Spencer-Brown’s calculus. We specify the wiring, unit record cost and tests. Lean verifies reversible motion before recording and persistence of recorded answers in this system. The 31 readings document the choices and interpretation. The trace gives cost shares. Their interpretation as probabilities and the composition of independently prepared systems remain open.
+
+- [Animation](https://admissibilityphysics.com/#record-test) and [proof guide](https://admissibilityphysics.com/quantum-chain/#proof)
+- [The Quantum Chain V1.9](https://doi.org/10.5281/zenodo.25621419) and [Lean files](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/14216c9cf2861eb13206462e5e007e150a6de9bb)

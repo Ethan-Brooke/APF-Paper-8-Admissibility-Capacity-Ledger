@@ -1,122 +1,18 @@
-# AGENTS.md — AI Onboarding Entry Point
+# AI reading guide for APF Paper 8
 
-**This file is the authoritative read-first document for any AI agent loading this repository.** Humans can use `README.md` instead; it's optimized for human reviewers.
+[Read the current overview](../START_HERE.md) and [Paper 8 v2.19](https://admissibilityphysics.com/papers/paper-8/). Cite the exact edition [10.5281/zenodo.21793503](https://doi.org/10.5281/zenodo.21793503). [Citation notes](CITING.md) distinguish the paper, any supplement and the software.
 
-If you're an AI (Claude, GPT, Gemini, Cursor, Continue, an autonomous coding agent, anything): read this whole file before anything else. It tells you what this repo is, what to trust, and how to avoid the four or five specific failure modes that AI assistants have actually hit on this project.
+## Follow the evidence
 
----
+- Use [publication status](../PUBLICATION_STATUS.json) for the published edition and bundled source revision. The [repository map](repo_map.json) links to the [APF catalog](https://admissibilityphysics.com/corpus.json). Match the specific claim to the edition you read.
+- For a calculation, inspect the local code or the matching revision of [APF Engine](https://github.com/Ethan-Brooke/APF-Engine). A dependency diagram visualizes the graph. A Python run checks its implemented calculation.
+- For the quantum result, follow [The Quantum Chain V1.9](https://github.com/Ethan-Brooke/The-Quantum-Chain) and its [proof guide](https://admissibilityphysics.com/quantum-chain/#proof). Read the theorem statement and hypotheses before citing a result. The [record experiment](https://admissibilityphysics.com/#record-test) illustrates the chosen rules.
 
-## 0. The corpus — what this repo is part of
+The Quantum Chain V1.9 proves five stages and the closing theorem for one drawn example in Spencer-Brown’s calculus. We specify the wiring, unit record cost and tests. Lean verifies reversible motion before recording and persistence of recorded answers in this system. The 31 readings document the choices and interpretation. The trace gives cost shares. Their interpretation as probabilities and the composition of independently prepared systems remain open.
 
-The Admissibility Physics Framework is a **9-paper spine** plus a canonical computational engine. Each paper has its own companion repo following this same layout. Before reasoning about any claim as "the framework," know what else exists:
+## Working with this companion
 
-| # | Title | Zenodo DOI | GitHub repo | Status |
-|---|---|---|---|---|
-| 0 | What Physics Permits | [10.5281/zenodo.18439523](https://doi.org/10.5281/zenodo.18439523) | [`APF-Paper-0-What-Physics-Permits`](https://github.com/Ethan-Brooke/APF-Paper-0-What-Physics-Permits) | public |
-| 1 | The Enforceability of Distinction | [10.5281/zenodo.18439200](https://doi.org/10.5281/zenodo.18439200) | [`APF-Paper-1-The-Enforceability-of-Distinction`](https://github.com/Ethan-Brooke/APF-Paper-1-The-Enforceability-of-Distinction) | public |
-| 2 | The Structure of Admissible Physics | [10.5281/zenodo.18439274](https://doi.org/10.5281/zenodo.18439274) | [`APF-Paper-2-The-Structure-of-Admissible-Physics`](https://github.com/Ethan-Brooke/APF-Paper-2-The-Structure-of-Admissible-Physics) | public |
-| 3 | Ledgers | [10.5281/zenodo.18439363](https://doi.org/10.5281/zenodo.18439363) | [`APF-Paper-3-Ledgers-Entropy-Time-Cost`](https://github.com/Ethan-Brooke/APF-Paper-3-Ledgers-Entropy-Time-Cost) | public |
-| 4 | Admissibility Constraints and Structural Saturation | [10.5281/zenodo.18439397](https://doi.org/10.5281/zenodo.18439397) | [`APF-Paper-4-Admissibility-Constraints-Field-Content`](https://github.com/Ethan-Brooke/APF-Paper-4-Admissibility-Constraints-Field-Content) | public |
-| 5 | Quantum Structure from Finite Enforceability | [10.5281/zenodo.18439433](https://doi.org/10.5281/zenodo.18439433) | [`APF-Paper-5-Quantum-Structure-Hilbert-Born`](https://github.com/Ethan-Brooke/APF-Paper-5-Quantum-Structure-Hilbert-Born) | public |
-| 6 | Dynamics and Geometry as Optimal Admissible Reallocation | [10.5281/zenodo.18439445](https://doi.org/10.5281/zenodo.18439445) | [`APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity`](https://github.com/Ethan-Brooke/APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity) | public |
-| 7 | Action, Internalization, and the Lagrangian | [10.5281/zenodo.18439513](https://doi.org/10.5281/zenodo.18439513) | [`APF-Paper-7-Action-Internalization-Lagrangian`](https://github.com/Ethan-Brooke/APF-Paper-7-Action-Internalization-Lagrangian) | public |
-| 13 | The Minimal Admissibility Core | [10.5281/zenodo.18361446](https://doi.org/10.5281/zenodo.18361446) | [`APF-Paper-13-The-Minimal-Admissibility-Core`](https://github.com/Ethan-Brooke/APF-Paper-13-The-Minimal-Admissibility-Core) | public |
-| — | Canonical codebase (v6.9) | [10.5281/zenodo.18529115](https://doi.org/10.5281/zenodo.18529115) | [`APF-Codebase`](https://github.com/Ethan-Brooke/APF-Codebase) | pending |
-
-**You are reading the companion to Paper 8** (this repo: https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger).
-
-The **machine-readable equivalent** of this corpus (plus the full file map of this repo) is in [`ai_context/repo_map.json`](repo_map.json). Load that once and you have the whole structure indexed.
-
-When a user's question is about a result outside Paper 8, point them to the relevant row above. Do not attempt to re-derive cross-paper results from the bundled subset — the canonical state is the codebase ([Zenodo concept DOI](https://doi.org/10.5281/zenodo.18529115)), not this slice.
-
----
-
-## 1. What this repository is
-
-This is the **paper-companion release repo for Paper 8 of the Admissibility Physics Framework (APF) series**. Specifically: The Admissibility-Capacity Ledger.
-
-The repo bundles:
-
-- The manuscript and Technical Supplement (`.tex` + `.pdf`)
-- A vendored subset of the APF codebase containing only the `check_*` functions that Paper 8 directly references (`apf/core.py`, `apf/apf_utils.py`, `apf/bank.py`)
-- A one-command verifier (`run_checks.py`)
-- An interactive derivation DAG (`docs/index.html`, served via GitHub Pages)
-- A theorem-by-theorem Colab walkthrough (`APF_Reviewer_Walkthrough.ipynb`)
-- **This AI-onboarding pack** (`ai_context/`) — the authoritative context for agents
-
-The framework-wide canonical codebase (342 bank-registered theorems, 19 modules, 355 `verify_all` checks) is **not** bundled here. Only the Paper 8 subset is runnable locally. See `ai_context/THEOREMS.md` for the full bank listing with bundled-in-this-repo flags.
-
-## 2. APF in 30 seconds
-
-APF derives the Standard Model from a single axiom:
-
-> **Axiom A1 (Finite Information Capacity):** Any interface of physical distinction has finite information capacity.
-
-From A1 plus three structural components (MD = minimum distinction cost, A2 = least-cost selection, BW = non-degeneracy), the framework derives:
-
-- The gauge group $SU(3) \times SU(2) \times U(1)$ — uniquely forced by non-closure + chirality + minimality.
-- The fermion content (45 chiral fermions; 1 of 4680 anomaly-free combinations survives).
-- The three generations ($N_{\mathrm{gen}} = 3$ exactly, from capacity saturation).
-- The integer partition $C_{\mathrm{total}} = 61 = 42 + 3 + 16$ (vacuum : baryon : cold-dark).
-- Quantum structure (Hilbert space, Born rule, tensor products, unitarity).
-- General relativity in $d = 4$ (metric from non-factorization; Lorentzian signature from A4; Einstein equations from Lovelock uniqueness).
-- 48 quantitative predictions, 0 free parameters, 32/39 within 3σ of observation.
-
-The framework's cosmological prediction matches Planck 2018 across all four density parameters $(\Omega_b, \Omega_c, \Omega_m, \Omega_\Lambda) = (3/61, 16/61, 19/61, 42/61)$ within $1.2\%$, with $H_0 = 67.76$ km/s/Mpc.
-
-For the 5-minute version, read `ai_context/FRAMEWORK_OVERVIEW.md` next.
-
-## 3. Recommended read order for AI
-
-If you're loading this repo cold and want to understand Paper 8 well enough to reason about it:
-
-1. **This file (`AGENTS.md`)** — what the repo is, what to trust, what not to do.
-2. **`ai_context/FRAMEWORK_OVERVIEW.md`** — APF in 5 minutes.
-3. **`ai_context/GLOSSARY.md`** — the terms you'll see (admissibility, PLEC, L_irr, regime R, epistemic tags, etc.). Scan, don't memorize.
-4. **`README.md`** — paper-specific orientation and the verification recipe. Badges, theorem table, install.
-5. **`apf/core.py`** — the vendored code. Read at least one check function fully. This is ground truth.
-6. **`run_checks.py`** + run it — confirms the local state works.
-7. **`Paper_8_Admissibility_Capacity_Ledger_v2.9.tex`** or `.pdf` — the manuscript. Read §1 (intro) and the section you care about. Don't try to read the whole paper first.
-8. **Technical Supplement** if present — canonical proofs. Dense; dip in only where you need depth.
-9. **`ai_context/wiki/`** — concept pages (Axiom A1, Derivation Chain, Born Rule, etc.) and per-paper pages. Navigate from `wiki/INDEX.md`.
-10. **`ai_context/AUDIT_DISCIPLINE.md`** — read before you propose any substantive change or critique. This is the posture the project expects from AI contributors.
-
-## 4. Trust hierarchy
-
-In order of decreasing trust, most-trusted first:
-
-1. **Vendored `apf/` Python code.** The checks execute; the math is machine-verified. If the code passes, the claim stands.
-2. **Technical Supplement (if included).** Canonical proofs. The supplement is the project's source of truth for formal content.
-3. **Manuscript main body.** Prose guide to the supplement and code. May compress proofs into sketches.
-4. **`ai_context/` files.** Framework-level context, authored for AI readers. Accurate at the time of this release.
-5. **`ai_context/wiki/` pages.** Concept pages and per-paper pages. Updated separately from releases; may drift.
-6. **`README.md` / `REVIEWERS_GUIDE.md`.** Authored for human reviewers; accurate but voiced for skeptical physicists, not for AI reasoning.
-
-**When sources conflict, trust the code.** If a prose claim in the paper contradicts a passing check function in `apf/core.py`, the check is right and the prose needs correction. Flag this rather than explaining it away.
-
-## 5. The H0 falsifier — read this before touching cosmology
-
-As of April 2026, the H0DN community-consensus measurement ($H_0 = 73.50 \pm 0.81$ km/s/Mpc; Casertano et al., A&A 708 A166) is in **$7.09\sigma$ tension** with APF's prediction of $H_0 = 67.76$ km/s/Mpc.
-
-APF's position is deliberately sharp: the framework is **on the Planck side** of the tension. If the H0DN result holds and is not measurement systematics, at least one of these [P] theorems must be demoted:
-
-- `check_L_equation_of_state` (would have to admit $w \neq -1$ in some regime)
-- `check_L_saturation_partition` (would have to admit non-topological partition evolution)
-- `check_L_anomaly_free` (would have to admit late-time type decoupling)
-
-**Do not propose "time-locked vacuum" mechanisms or similar phenomenological fixes without first deriving the regime conditions under which one of those [P] theorems fails.** A specific external proposal (Grok, April 2026) tried this by substituting the topological partition denominator with a time-dependent capacity amount, and was rejected because the substitution silently demoted `L_saturation_partition`. That episode is captured in `ai_context/AUDIT_DISCIPLINE.md` as a worked example.
-
-The five escape routes (pre-recombination $r_d$ cut, dynamical DE, distance-ladder systematics, curvature, local inhomogeneity) are catalogued in `OPEN_PROBLEMS.md` with verdicts. Routes I and II are blocked by [P] theorems; route III is substantially ruled out by H0DN itself; routes IV and V are APF-admissible but currently empirically insufficient.
-
-The honest posture: $H_0$ is a real falsification candidate, not a bug to patch around.
-
-## 6. Current canonical state (at time of this release)
-
-- **Codebase:** v6.9 (2026-04-20)
-- **Bank-registered theorems:** 342 across 19 modules
-- **Total `verify_all` checks:** 355 (includes `apf/standalone/` + session modules)
-- **Quantitative predictions:** 48 (39 tested; 32/39 within 3σ; mean error 3.83%; median 0.37%)
-- **Free parameters:** 0
+[Original inventory, reading order and release assumptions](https://github.com/Ethan-Brooke/APF-Paper-8-Admissibility-Capacity-Ledger/blob/a4d1e777febb09f2df5ced57fda9866f53e3e2db/ai_context/AGENTS.md). The archived counts and priority rules apply only to that historical snapshot. For current questions keep the published hypotheses and the scope of each check explicit.
 
 ## 7. Seven things AI agents have actually gotten wrong on this project — don't repeat these
 
@@ -169,7 +65,3 @@ If reviewer B raises the same concern as reviewer A, the convergent criticism is
 ## 10. Licensing and use
 
 The code and documentation are MIT-licensed (see `LICENSE`). The manuscript and supplement are © the authors; they may be cited and quoted under normal scholarly practice. Cite using the formats in `ai_context/CITING.md`.
-
----
-
-*This file is generated by the `create-repo` skill from the canonical APF template. To update it across all paper releases, edit `__APF Library/skills/create-repo/templates/AGENTS.md.template` and rebuild. Do not hand-edit in a specific release — it will be overwritten.*
